@@ -1,0 +1,104 @@
+body {
+    font-family: sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(to bottom, #8C2DFE, #4D47ED, #1DA8BA);
+    color: white;
+    text-align: center;
+    min-height: 100vh;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+}
+
+.logo img {
+    height: 35px;
+    width: auto;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+nav li {
+    margin: 0 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px; 
+    font-family: sans-serif; 
+}
+
+.buttons button {
+    border: none;
+        font-size: 16px; 
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.buttons .blurred {
+    background-color: rgba(255, 255, 255, 0.244); 
+    color: white;
+    margin-right: 10px;
+    backdrop-filter: blur(5px); 
+}
+
+.buttons .active {
+    background-color: white;
+    color: black;
+}
+
+main {
+    padding: 0px;
+}
+
+.hero-text h1 {
+    font-size: 130px;
+    margin: 0;
+    font-family: sans-serif; 
+    font-weight: 300;
+}
+
+.hero-text p {
+    font-size: 26px;
+   padding: 10px;
+   line-height: 1.2;
+}
+
+.cta-buttons {
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+}
+
+.cta-buttons button {
+    border: none;
+    padding: 18px 35px;
+    border-radius: 8px;
+    cursor: pointer;
+    margin: 0 10px;
+    font-size: 20px;
+     
+
+}
+
+.cta-buttons .start-designing {
+    background-color: white;
+    color: black;
+}
+
+.cta-buttons .explore-launches {
+    background-color: rgba(0, 0, 0, 0.4); 
+    color: white;
+    backdrop-filter: blur(5px); 
+}
